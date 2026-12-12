@@ -1,0 +1,6 @@
+{
+  "name": "Cloudberry Slime Studio",
+  "description": "Handmade small-batch fluffy slime crafted with care in Canada. Handmade slime • Made with care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
